@@ -1,0 +1,29 @@
+# Virtual Environments
+venv/
+env/
+.env/
+ENV/
+bin/
+lib/
+include/
+share/
+pyvenv.cfg
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Environment variables (Sensitive info!)
+.env
+.venv
+
+# IDEs and Editors
+.vscode/
+.idea/
+.DS_Store
